@@ -1,2 +1,2 @@
-# san-francisco-housing
-San Francisco Housing project
+# San Francisco Housing Data Project
+Some description here
